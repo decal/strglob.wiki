@@ -1,0 +1,8 @@
+* [Numeric Ranges](Number-Ranges.md)
+  - [Zero Padded Numeric Ranges](ZeroPad-Ranges.md)
+  - [Negative Numeric Ranges](Negative-Ranges.md)
+* [Alphabetic Ranges](Alpha-Ranges.md)
+* [Reverse Ranges](Reverse-Ranges.md)
+* [Character Classes](Char-Classes.md)
+* [String Classes](String-Classes.md)
+* [String Sets](String-Sets.md)
