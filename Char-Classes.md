@@ -4,14 +4,14 @@
 
 > The character classes feature of strglob implements an ordered set of bytes.
 > Specifying a character class is done by surrounding string with colons and 
-> curly braces.  Refer to the example below for a demonstration of the "digit"
+> square brackets.  Refer to the sample below for a demonstration of the "digit"
 > character class which encapsulates the characters '0' through '9'.
 
 * * *
 
 ### Input 
 
-{:digit:}
+[:digit:]
 
 * * *
 
