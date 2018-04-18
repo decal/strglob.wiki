@@ -6,24 +6,24 @@
 
 #### Digit Ranges
 
-* [Numeric Ranges](_Number-Ranges.md)
-  - [Zero Padded Numeric Ranges](ZeroPad-Ranges.md)
-  - [Negative Numeric Ranges](Negative-Ranges.md)
+* [Numeric Ranges](Number-Ranges)
+  - [Zero Padded Numeric Ranges](ZeroPad-Ranges)
+  - [Negative Numeric Ranges](Negative-Ranges)
 
 #### Alpha Ranges
 
-* [Alphabetic Ranges](Alpha-Ranges.md)
+* [Alphabetic Ranges](Alpha-Ranges)
 
 #### Reverse Ranges
 
-* [Reverse Ranges](Reverse-Ranges.md)
+* [Reverse Ranges](Reverse-Ranges)
 
 ### Classes
 
-* [Character Classes](Char-Classes.md)
-* [String Classes](String-Classes.md)
+* [Character Classes](Char-Classes)
+* [String Classes](String-Classes)
 
 ### Sets
 
-* [String Sets](String-Sets.md)
+* [String Sets](String-Sets)
 
