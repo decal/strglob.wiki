@@ -1,4 +1,4 @@
-_[Home](Home)_
+**[Home](Home)**
 
 * [Number Ranges](Number-Ranges)
   - [Zero Padded Number Ranges](ZeroPad-Ranges)
