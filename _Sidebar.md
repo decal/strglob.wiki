@@ -1,8 +1,8 @@
 **[Home](Home)**
 
 * [Number Ranges](Number-Ranges)
-  - [Zero Padded Number Ranges](ZeroPad-Ranges)
-  - [Negative Integer Ranges](Negative-Ranges)
+  - [Negative Integer Ranges](Negative-Integer)
+  - [Zero Padded Ranges](Zero-Padded)
 * [Letter Ranges](Letter-Ranges)
 * [Reverse Ranges](Reverse-Ranges)
 * [Character Classes](Char-Classes)

@@ -1,36 +1,44 @@
 # strglob wiki
 
-## Features
+## Ranges
 
-### Ranges
-
-#### Digital Ranges
+### Digital Ranges
 
 * [Number Ranges](Number-Ranges)
-  - [Zero-Padded Digital Ranges](ZeroPad-Ranges)
-  - [Negative Integer Ranges](Negative-Ranges)
 
-#### Letter Ranges
+#### Padded Ranges
+
+> Range values may be padded with an arbitrary number of zeroes
+
+  - [Padded Ranges](Padded-Ranges)
+
+#### Integer Ranges
+
+> Ranges can be defined for negative numbers (for the minimum and/or maximum values)
+
+  - [Integer Ranges](Integer-Ranges)
+
+### Letter Ranges
 
 * [Letter Ranges](Letter-Ranges)
 
-#### Reverse Ranges
+### Reverse Ranges
 
 * [Reverse Ranges](Reverse-Ranges)
 
-### Classes
+## Classes
 
-#### Character Classes
+### Character Classes
 
 * [Character Classes](Char-Classes)
 
-#### String Classes
+### String Classes
 
 * [String Classes](String-Classes)
 
-### Sets
+## Sets
 
-#### String Sets
+### String Sets
 
 * [String Sets](String-Sets)
 
