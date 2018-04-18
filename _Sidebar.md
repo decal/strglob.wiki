@@ -1,8 +1,8 @@
-**[Home](Home)**
+**[strglob wiki Home](Home)**
 
 * [Number Ranges](Number-Ranges)
-  - [Negative Integer Ranges](Negative-Integer)
-  - [Zero Padded Ranges](Zero-Padded)
+  - [Zero Padded Ranges](Zero-Padded-Ranges)
+  - [Negative Integer Ranges](Negative-Integer-Ranges)
 * [Letter Ranges](Letter-Ranges)
 * [Reverse Ranges](Reverse-Ranges)
 * [Character Classes](Char-Classes)

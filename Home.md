@@ -5,18 +5,8 @@
 ### Digital Ranges
 
 * [Number Ranges](Number-Ranges)
-
-#### Padded Ranges
-
-> Range values may be padded with an arbitrary number of zeroes
-
-  - [Padded Ranges](Padded-Ranges)
-
-#### Integer Ranges
-
-> Ranges can be defined for negative numbers (for the minimum and/or maximum values)
-
-  - [Integer Ranges](Integer-Ranges)
+  - [Zero Padded Ranges](Zero-Padded-Ranges)
+  - [Negative Integer Ranges](Negative-Integer-Ranges)
 
 ### Letter Ranges
 
