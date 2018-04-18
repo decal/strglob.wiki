@@ -1,1 +1,26 @@
-test
+# strglob
+
+## Number Ranges
+
+> The number ranges feature of strglob implements an ordered set of whole 
+> numbers. Specifying a number range is done by surrounding the numbers with
+> square brackets and using a dash as a delimiter.  Refer to the example below
+> for a simple demonstration. 
+
+* * *
+
+### Input 
+
+[1-4]
+
+* * *
+
+### Output
+
+1
+2
+3
+4
+
+* * *
+
