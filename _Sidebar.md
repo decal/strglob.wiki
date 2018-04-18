@@ -1,4 +1,4 @@
-* [Numeric Ranges](_Number-Ranges.md)
+* [Numeric Ranges](Number-Ranges.md)
   - [Zero Padded Numeric Ranges](ZeroPad-Ranges.md)
   - [Negative Numeric Ranges](Negative-Ranges.md)
 * [Alphabetic Ranges](Alpha-Ranges.md)
