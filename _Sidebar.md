@@ -1,10 +1,5 @@
-# strglob wiki
+*[Home](Home)*
 
-[Home](Home)
-
-## Features
-
-### Ranges
 * [Number Ranges](Number-Ranges)
   - [Zero Padded Number Ranges](ZeroPad-Ranges)
   - [Negative Integer Ranges](Negative-Ranges)
