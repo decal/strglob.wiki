@@ -4,15 +4,15 @@
 
 ### Ranges
 
-#### Digit Ranges
+#### Digital Ranges
 
-* [Numeric Ranges](Number-Ranges)
-  - [Zero Padded Numeric Ranges](ZeroPad-Ranges)
-  - [Negative Numeric Ranges](Negative-Ranges)
+* [Number Ranges](Number-Ranges)
+  - [Zero-Padded Digital Ranges](ZeroPad-Ranges)
+  - [Negative Integer Ranges](Negative-Ranges)
 
-#### Alpha Ranges
+#### Letter Ranges
 
-* [Alphabetic Ranges](Alpha-Ranges)
+* [Letter Ranges](Letter-Ranges)
 
 #### Reverse Ranges
 
@@ -20,10 +20,17 @@
 
 ### Classes
 
+#### Character Classes
+
 * [Character Classes](Char-Classes)
+
+#### String Classes
+
 * [String Classes](String-Classes)
 
 ### Sets
+
+#### String Sets
 
 * [String Sets](String-Sets)
 
