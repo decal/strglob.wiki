@@ -20,7 +20,7 @@
 
 ### Character Classes
 
-* [Character Classes](Char-Classes)
+* [Character Classes](Character-Classes)
 
 ### String Classes
 

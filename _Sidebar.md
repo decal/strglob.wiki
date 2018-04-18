@@ -5,6 +5,6 @@
   - [Negative Integer Ranges](Negative-Integer-Ranges)
 * [Letter Ranges](Letter-Ranges)
 * [Reverse Ranges](Reverse-Ranges)
-* [Character Classes](Char-Classes)
+* [Character Classes](Character-Classes)
 * [String Classes](String-Classes)
 * [String Sets](String-Sets)
