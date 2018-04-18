@@ -1,11 +1,11 @@
-test# strglob
+# strglob wiki
 
 ## Character Classes
 
 > The character classes feature of strglob implements an ordered set of bytes.
 > Specifying a character class is done by surrounding string with colons and 
-> square brackets.  Refer to the sample below for a demonstration of the "digit"
-> character class which encapsulates the characters '0' through '9'.  A list of
+> square brackets.  Refer to the sample below for a demonstration of the `[:digit:]`
+> character class which encapsulates the characters `0` through `9`.  A list of
 > all available character classes follows:
 
 * `[:alnum:]`

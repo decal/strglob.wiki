@@ -1,4 +1,4 @@
-test# strglob
+# strglob wiki
 
 ## String Sets
 

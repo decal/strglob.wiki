@@ -1,4 +1,4 @@
-# strglob
+# strglob wiki
 
 ## Features
 

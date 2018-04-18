@@ -1,4 +1,4 @@
-# strglob
+# strglob wiki
 
 ## Number Ranges
 
@@ -9,13 +9,13 @@
 
 * * *
 
-### Input 
+### Example Input 
 
 `[1-4]`
 
 * * *
 
-### Output
+### Example Output
 
 1<br />
 2<br />
