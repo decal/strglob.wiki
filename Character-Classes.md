@@ -76,7 +76,66 @@
 </p>
 </details>
 
-* `[:alpha:]`
+<details>
+<summary>
+<code>[:alpha:]</code>
+</summary>
+<p>
+<code>a</code><br />
+<code>b</code><br />
+<code>c</code><br />
+<code>d</code><br />
+<code>e</code><br />
+<code>f</code><br />
+<code>g</code><br />
+<code>h</code><br />
+<code>i</code><br />
+<code>j</code><br />
+<code>k</code><br />
+<code>l</code><br />
+<code>m</code><br />
+<code>n</code><br />
+<code>o</code><br />
+<code>p</code><br />
+<code>q</code><br />
+<code>r</code><br />
+<code>s</code><br />
+<code>t</code><br />
+<code>u</code><br />
+<code>v</code><br />
+<code>w</code><br />
+<code>x</code><br />
+<code>y</code><br />
+<code>z</code><br />
+<code>A</code><br />
+<code>B</code><br />
+<code>C</code><br />
+<code>D</code><br />
+<code>E</code><br />
+<code>F</code><br />
+<code>G</code><br />
+<code>H</code><br />
+<code>I</code><br />
+<code>J</code><br />
+<code>K</code><br />
+<code>L</code><br />
+<code>M</code><br />
+<code>N</code><br />
+<code>O</code><br />
+<code>P</code><br />
+<code>Q</code><br />
+<code>R</code><br />
+<code>S</code><br />
+<code>T</code><br />
+<code>U</code><br />
+<code>V</code><br />
+<code>W</code><br />
+<code>X</code><br />
+<code>Y</code><br />
+<code>Z</code><br />
+</p>
+</details>
+
 * `[:ascii:]`
 * `[:blank:]`
 * `[:cntrl:]`
