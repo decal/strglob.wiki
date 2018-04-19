@@ -17,10 +17,10 @@
 
 ### Lowercase Example Output
 
-a<br />
-b<br />
-c<br />
-d<br />
+`a`<br />
+`b`<br />
+`c`<br />
+`d`<br />
 
 * * *
 
@@ -32,10 +32,10 @@ d<br />
 
 ### Uppercase Example Output
 
-E<br />
-F<br />
-G<br />
-H<br />
+`E`<br />
+`F`<br />
+`G`<br />
+`H`<br />
 
 * * *
 
