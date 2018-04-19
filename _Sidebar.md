@@ -8,3 +8,4 @@
 * [Character Classes](Character-Classes)
 * [String Classes](String-Classes)
 * [String Sets](String-Sets)
+* [String Includes](String-Includes)

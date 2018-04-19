@@ -32,3 +32,7 @@
 
 * [String Sets](String-Sets)
 
+### String Includes
+
+* [String Includes](String-Includes)
+
