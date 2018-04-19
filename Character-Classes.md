@@ -8,7 +8,7 @@
 > character class which encapsulates the characters `0` through `9`.  A list of
 > all available character classes follows:
 
-<details><code><summary>[:alnum:]</summary><p>a<br />b<br />c<br />d<br />e<br />0<br /></code></details>
+<details><summary><code>[:alnum:]</code></summary><p><code>a<br />b<br />c<br />d<br />e<br />0<br /></code></p></details>
 * `[:alpha:]`
 * `[:ascii:]`
 * `[:blank:]`
