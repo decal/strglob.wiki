@@ -18,10 +18,12 @@
 
 ### Example Output
 
-`hello world!`<br />
-`yellow werld?`<br />
-`halo wirld;`<br />
-`jell-o curls..`<br />
+```
+hello world!
+yellow werld?
+halo wirld;
+jell-o curls..
+```
 
 * * *
 
