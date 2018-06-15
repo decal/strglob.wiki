@@ -9,9 +9,11 @@
 
 * * *
 
-### Lowercase Example Input 
+### Lowercase Example Inputs 
 
-`[a-d]`
+`[a-d]`<br />
+`{a..d}`<br />
+`{a..d..1}`<br />
 
 * * *
 
@@ -24,9 +26,11 @@
 
 * * *
 
-### Uppercase Example Input
+### Uppercase Example Inputs
 
-`[E-H]`
+`[E-H]`<br />
+`{E..H}`<br />
+`{E..H..1}`<br />
 
 * * *
 
