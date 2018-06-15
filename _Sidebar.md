@@ -9,3 +9,4 @@
 * [String Classes](String-Classes)
 * [String Sets](String-Sets)
 * [String Includes](String-Includes)
+* [Environment Expansion](Environment-Expansion)
