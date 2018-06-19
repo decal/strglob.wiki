@@ -32,11 +32,13 @@
 
 * [String Sets](String-Sets)
 
-### String Includes
-
-* [String Includes](String-Includes)
+## Shell Features
 
 ### Environment Expansion
 
 * [Environment Expansion](Environment-Expansion)
+
+### File Includes
+
+* [File Includes](File-Includes)
 
