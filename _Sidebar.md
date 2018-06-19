@@ -8,5 +8,5 @@
 * [Character Classes](Character-Classes)
 * [String Classes](String-Classes)
 * [String Sets](String-Sets)
-* [String Includes](String-Includes)
 * [Environment Expansion](Environment-Expansion)
+* [File Includes](File-Includes)
